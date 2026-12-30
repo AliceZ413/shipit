@@ -1,25 +1,26 @@
 language: node_js
+dist: jammy
 
 node_js:
-  - 8
-  - 10
+  - '24.15.0'
 
 before_install:
-  - curl -o- -L https://yarnpkg.com/install.sh | bash -s -- --version 0.28.4
-  - export PATH="$HOME/.yarn/bin:$PATH"
+  - npm install --global "$(node -p 'require("./package.json").packageManager')"
+
+install:
+  - pnpm install --frozen-lockfile --store-dir "$HOME/.pnpm-store"
 
 script:
   - chmod 700 ssh && chmod 644 ssh/id_rsa.pub && chmod 600 ssh/id_rsa
-  - yarn ci
+  - ./node_modules/.bin/vp run ci
 
 notifications:
   email: false
 
 cache:
-  yarn: true
   directories:
     - '.eslintcache'
-    - 'node_modules'
+    - $HOME/.pnpm-store
 
 addons:
   ssh_known_hosts: test.shipitjs.com

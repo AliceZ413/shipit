@@ -10,5 +10,6 @@ export default defineConfig({
     },
     format: ['cjs', 'esm'],
     outDir: 'lib',
+    sourcemap: true,
   },
 })

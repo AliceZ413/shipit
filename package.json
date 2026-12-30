@@ -1,6 +1,9 @@
 {
   "license": "MIT",
   "private": true,
+  "engines": {
+    "node": "^24.11.0"
+  },
   "scripts": {
     "postinstall": "chmod 400 ./ssh/id_rsa ./ssh/id_rsa.pub",
     "build": "vp run -r build",
@@ -20,7 +23,7 @@
     "@types/interpret": "^1.1.4",
     "@types/liftoff": "2.5.1",
     "@types/lodash": "^4.17.28",
-    "@types/node": "^26.6.12",
+    "@types/node": "^24.19.5",
     "@types/pretty-hrtime": "^1.0.3",
     "@types/tmp": "0.1.0",
     "@types/v8flags": "^3.1.3",

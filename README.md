@@ -57,6 +57,8 @@ module.exports = shipit => {
 
 3.  You can rollback using `npx shipit staging rollback`
 
+Try a task locally with the CLI built from this checkout in the [local example](examples/local).
+
 ## Recipes
 
 ### Copy config file
