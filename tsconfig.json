@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "target": "ES2018",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2018"],
+    "strict": true,
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "noEmit": true,
+    "types": ["node"],
+    "baseUrl": ".",
+    "paths": {
+      "ssh-pool": ["packages/ssh-pool/src/index.ts"],
+      "shipit-cli": ["packages/shipit-cli/src/index.ts"]
+    }
+  },
+  "include": [
+    "types/**/*.d.ts",
+    "packages/ssh-pool/src/**/*.ts",
+    "packages/shipit-cli/src/**/*.ts",
+    "packages/shipit-deploy/src/**/*.ts"
+  ]
+}

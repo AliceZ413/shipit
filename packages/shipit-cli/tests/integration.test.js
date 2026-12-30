@@ -1,7 +1,7 @@
 import path from 'path'
 import { exec } from 'ssh-pool'
 
-const shipitCli = path.resolve(__dirname, '../src/cli.js')
+const shipitCli = path.resolve(__dirname, '../src/cli.ts')
 const shipitFile = path.resolve(__dirname, './sandbox/shipitfile.babel.js')
 const babelNode = require.resolve('@babel/node/bin/babel-node');
 

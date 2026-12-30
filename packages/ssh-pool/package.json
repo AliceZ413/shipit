@@ -9,6 +9,7 @@
   "license": "MIT",
   "repository": "https://github.com/shipitjs/shipit/tree/master/packages/shipit-deploy",
   "main": "lib/index.js",
+  "types": "lib/index.d.ts",
   "keywords": [
     "shipit",
     "automation",
@@ -17,7 +18,7 @@
   ],
   "scripts": {
     "prebuild": "rm -rf lib/",
-    "build": "babel --config-file ../../babel.config.js -d lib --ignore \"**/*.test.js\" src",
+    "build": "babel --config-file ../../babel.config.js -d lib --extensions \".ts\" --ignore \"**/*.test.js,**/*.d.ts\" src && tsc -p tsconfig.build.json",
     "prepublishOnly": "yarn run build"
   },
   "dependencies": {
