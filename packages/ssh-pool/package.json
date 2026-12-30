@@ -8,8 +8,21 @@
   "author": "Greg Bergé <berge.greg@gmail.com>",
   "license": "MIT",
   "repository": "https://github.com/shipitjs/shipit/tree/master/packages/shipit-deploy",
-  "main": "lib/index.js",
-  "types": "lib/index.d.ts",
+  "main": "./lib/index.cjs",
+  "module": "./lib/index.mjs",
+  "types": "./lib/index.d.cts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./lib/index.d.mts",
+        "default": "./lib/index.mjs"
+      },
+      "require": {
+        "types": "./lib/index.d.cts",
+        "default": "./lib/index.cjs"
+      }
+    }
+  },
   "keywords": [
     "shipit",
     "automation",
@@ -17,9 +30,9 @@
     "ssh"
   ],
   "scripts": {
-    "prebuild": "rm -rf lib/",
-    "build": "babel --config-file ../../babel.config.js -d lib --extensions \".ts\" --ignore \"**/*.test.js,**/*.d.ts\" src && tsc -p tsconfig.build.json",
-    "prepublishOnly": "yarn run build"
+    "build": "vp pack",
+    "dev": "vp pack --watch",
+    "prepublishOnly": "vp run build"
   },
   "dependencies": {
     "stream-line-wrapper": "^0.1.1",
