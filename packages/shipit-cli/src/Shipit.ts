@@ -3,9 +3,10 @@ import { ChildProcess } from 'child_process'
 import { Writable } from 'stream'
 import { ConnectionPool, exec, ExecResult, Remote } from 'ssh-pool'
 import LineWrapper from 'stream-line-wrapper'
-import Orchestrator from 'orchestrator'
 import chalk from 'chalk'
 import prettyTime from 'pretty-hrtime'
+import Orchestrator from './orchestrator'
+import type { OrchestratorTask } from './orchestrator'
 
 export interface ShipitServerObject {
   user?: string
@@ -71,6 +72,13 @@ function formatError(e: OrchestratorError) {
 }
 
 class Shipit extends Orchestrator {
+  /**
+   * Provide type hints for the function exported by a shipitfile.
+   */
+  static defineConfig(initialize: (shipit: Shipit) => unknown) {
+    return initialize
+  }
+
   config: ShipitConfig
 
   globalConfig: ShipitGlobalConfig
@@ -307,7 +315,7 @@ class Shipit extends Orchestrator {
   blTask(
     name: string,
     ...rest: Array<string[] | ((...args: unknown[]) => unknown)>
-  ) {
+  ): OrchestratorTask {
     this.task(name, ...(rest as [string[]?, ((...args: unknown[]) => unknown)?]))
     const task = this.tasks[name]
     task.blocking = true

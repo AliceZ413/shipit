@@ -27,8 +27,13 @@ Options:
 
 ## `shipitfile.js`
 
+Wrap the exported function in `Shipit.defineConfig` to get editor autocompletion for `shipit` and the options passed to `shipit.initConfig`. Add `// @ts-check` to also report type errors in JavaScript.
+
 ```js
-module.exports = shipit => {
+// @ts-check
+const Shipit = require('shipit-cli')
+
+module.exports = Shipit.defineConfig(shipit => {
   shipit.initConfig({
     staging: {
       servers: 'myproject.com',
@@ -38,8 +43,10 @@ module.exports = shipit => {
   shipit.task('pwd', async () => {
     await shipit.remote('pwd')
   })
-}
+})
 ```
+
+For ESM, use `import Shipit from 'shipit-cli'` and export `Shipit.defineConfig(...)` as the default.
 
 ## API
 

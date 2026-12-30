@@ -3,3 +3,5 @@ packages/*/lib
 packages/*/src/**/*.d.ts
 coverage/
 .eslintcache
+
+.history/

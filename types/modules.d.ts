@@ -1,26 +1,4 @@
-declare module 'orchestrator' {
-  import { EventEmitter } from 'events'
-
-  export interface OrchestratorTask {
-    fn: (...args: unknown[]) => unknown
-    dep: string[]
-    running?: boolean
-    blocking?: boolean
-  }
-
-  class Orchestrator extends EventEmitter {
-    tasks: Record<string, OrchestratorTask>
-    task(
-      name: string,
-      deps?: string[] | ((...args: unknown[]) => unknown),
-      fn?: (...args: unknown[]) => unknown,
-    ): void
-    start(...tasks: Array<string | string[]>): void
-    _readyToRunTask(...args: unknown[]): boolean
-  }
-
-  export = Orchestrator
-}
+declare module 'orchestrator'
 
 declare module 'stream-line-wrapper' {
   import { Transform, TransformOptions } from 'stream'
