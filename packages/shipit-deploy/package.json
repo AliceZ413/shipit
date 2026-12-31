@@ -1,13 +1,23 @@
 {
-  "name": "shipit-deploy",
+  "name": "@alicez413/shipit-deploy",
   "version": "5.3.0",
-  "description": "Official set of deploy tasks for Shipit.",
+  "description": "Deployment tasks for Shipit.",
   "engines": {
-    "node": ">=6"
+    "node": ">=24.11.0"
   },
   "author": "Greg Bergé <berge.greg@gmail.com>",
   "license": "MIT",
-  "repository": "https://github.com/shipitjs/shipit/tree/master/packages/shipit-deploy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AliceZ413/shipit.git",
+    "directory": "packages/shipit-deploy"
+  },
+  "homepage": "https://github.com/AliceZ413/shipit/tree/master/packages/shipit-deploy#readme",
+  "bugs": "https://github.com/AliceZ413/shipit/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": ["lib"],
   "main": "./lib/index.cjs",
   "module": "./lib/index.mjs",
   "types": "./lib/index.d.cts",
@@ -36,7 +46,10 @@
     "prepublishOnly": "vp run build"
   },
   "peerDependencies": {
-    "shipit-cli": "workspace:*"
+    "@alicez413/shipit-cli": "workspace:*"
+  },
+  "devDependencies": {
+    "@alicez413/ssh-pool": "workspace:*"
   },
   "dependencies": {
     "chalk": "^2.4.1",

@@ -1,4 +1,4 @@
-import Shipit from 'shipit-cli'
+import Shipit from '@alicez413/shipit-cli'
 import fs from 'fs'
 import tmp from 'tmp-promise'
 import { start } from '../../../tests/util'

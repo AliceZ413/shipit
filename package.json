@@ -12,7 +12,7 @@
     "format": "prettier --write \"**/*.{js,ts,json,md}\"",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "release": "vp exec -r -- npm publish --access public && conventional-github-releaser --preset angular",
+    "release": "vp run build && vp exec -- pnpm -r publish --access public",
     "test": "jest --runInBand"
   },
   "devDependencies": {
@@ -35,7 +35,6 @@
     "babel-preset-env": "^1.7.0",
     "chalk": "^2.4.1",
     "codecov": "^3.1.0",
-    "conventional-github-releaser": "^3.1.2",
     "eslint": "^6.2.2",
     "eslint-config-airbnb-base": "^14.0.0",
     "eslint-config-prettier": "^6.1.0",

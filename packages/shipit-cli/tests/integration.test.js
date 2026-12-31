@@ -1,5 +1,5 @@
 import path from 'path'
-import { exec } from 'ssh-pool'
+import { exec } from '@alicez413/ssh-pool'
 
 const shipitCli = path.resolve(__dirname, '../src/cli.ts')
 const shipitFile = path.resolve(__dirname, './sandbox/shipitfile.babel.js')

@@ -1,5 +1,5 @@
-import Shipit from 'shipit-cli'
-import path from 'path2/posix'
+import Shipit from '@alicez413/shipit-cli'
+import path from 'path2/posix/index.js'
 import { start } from '../../../tests/util'
 import finishTask from './finish'
 

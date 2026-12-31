@@ -1,5 +1,5 @@
-import { exec as baseExec, ExecException } from 'child_process'
-import { ChildModifier, ExecCommandOptions, ExecError, ExecResult } from './types'
+import { exec as baseExec } from 'child_process'
+import { ChildModifier, ExecCommandOptions, ExecResult } from './types'
 
 /* eslint-disable no-console */
 export const series = async <T>(tasks: Array<() => Promise<T>>): Promise<T[]> =>
@@ -35,13 +35,7 @@ export const exec = async (
       { ...DEFAULT_CMD_OPTIONS, ...options },
       (error, stdout, stderr) => {
         if (error) {
-          const execError = error as ExecError & ExecException
-          /* eslint-disable no-param-reassign */
-          execError.stdout = stdout
-          execError.stderr = stderr
-          execError.child = child
-          /* eslint-enable no-param-reassign */
-          reject(execError)
+          reject(Object.assign(error, { stdout, stderr, child }))
         } else {
           resolve({ child, stdout, stderr })
         }

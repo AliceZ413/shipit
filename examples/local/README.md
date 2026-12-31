@@ -2,7 +2,7 @@
 
 This example uses the CLI built from this checkout. The `hello` task runs a local command and prints `Hello from Shipit`.
 
-`Shipit.defineConfig` gives your editor autocompletion for `shipit` and its `initConfig` options after you build the packages. In an installed project, load Shipit with `const Shipit = require('shipit-cli')`.
+`Shipit.defineConfig` gives your editor autocompletion for `shipit` and its `initConfig` options after you build the packages. In an installed project, load Shipit with `const Shipit = require('@alicez413/shipit-cli')`.
 
 From the repository root, select the Node.js version from `.nvmrc`, install dependencies, and build the packages:
 

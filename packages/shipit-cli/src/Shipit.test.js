@@ -1,6 +1,6 @@
 /* eslint-disable import/no-extraneous-dependencies */
 import Stream from 'mock-utf8-stream'
-import { ConnectionPool } from 'ssh-pool'
+import { ConnectionPool } from '@alicez413/ssh-pool'
 import Shipit from './Shipit'
 
 describe('Shipit', () => {

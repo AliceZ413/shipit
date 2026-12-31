@@ -1,7 +1,7 @@
 /* eslint-disable no-console, no-underscore-dangle */
 import { ChildProcess } from 'child_process'
 import { Writable } from 'stream'
-import { ConnectionPool, exec, ExecResult, Remote } from 'ssh-pool'
+import { ConnectionPool, exec, ExecResult, Remote } from '@alicez413/ssh-pool'
 import LineWrapper from 'stream-line-wrapper'
 import chalk from 'chalk'
 import prettyTime from 'pretty-hrtime'

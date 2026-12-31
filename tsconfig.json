@@ -15,8 +15,8 @@
     "types": ["node"],
     "baseUrl": ".",
     "paths": {
-      "ssh-pool": ["packages/ssh-pool/src/index.ts"],
-      "shipit-cli": ["packages/shipit-cli/src/index.ts"]
+      "@alicez413/ssh-pool": ["packages/ssh-pool/src/index.ts"],
+      "@alicez413/shipit-cli": ["packages/shipit-cli/src/index.ts"]
     }
   },
   "include": [

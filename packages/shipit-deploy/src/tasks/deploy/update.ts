@@ -1,5 +1,5 @@
 import utils from 'shipit-utils'
-import path from 'path2/posix'
+import path from 'path2/posix/index.js'
 import p from 'path'
 import moment from 'moment'
 import chalk from 'chalk'

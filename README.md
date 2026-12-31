@@ -1,7 +1,8 @@
-<h1 align="center">
-  <img src="https://raw.githubusercontent.com/shipitjs/shipit/master/resources/shipit-logo-light.png" alt="Shipit" title="Shipit" width="300">
-</h1>
-<p align="center" style="font-size: 1.2rem;">Universal automation and deployment tool ⛵️</p>
+# Shipit
+
+基于 Shipit 的非官方 fork。 [原项目](https://github.com/shipitjs/shipit)
+
+An unofficial fork of [Shipit](https://github.com/shipitjs/shipit), an automation and deployment tool.
 
 [![Build Status][build-badge]][build]
 [![version][version-badge]][package]
@@ -15,9 +16,11 @@
 
 ## Install shipit command line tools and shipit-deploy in your project
 
+This fork uses the `@alicez413` npm scope and requires Node.js 24.11.0 or later.
+
 ```
-npm install --save-dev shipit-cli
-npm install --save-dev shipit-deploy
+npm install --save-dev @alicez413/shipit-cli
+npm install --save-dev @alicez413/shipit-deploy
 ```
 
 Shipit is an automation engine and a deployment tool.
@@ -39,7 +42,7 @@ Shipit provides a good alternative to Capistrano or other build tools. It is eas
 // shipitfile.js
 module.exports = shipit => {
   // Load shipit-deploy tasks
-  require('shipit-deploy')(shipit)
+  require('@alicez413/shipit-deploy')(shipit)
 
   shipit.initConfig({
     default: {
@@ -345,9 +348,9 @@ shipit.log('hello %s', 'world')
 
 ## Known Plugins
 
-### Official
+### Included in this fork
 
-- [shipit-deploy](https://github.com/shipitjs/shipit/tree/master/packages/shipit-deploy)
+- [@alicez413/shipit-deploy](packages/shipit-deploy)
 
 ### Third Party
 
@@ -377,9 +380,9 @@ MIT
 
 [build-badge]: https://img.shields.io/travis/shipitjs/shipit.svg?style=flat-square
 [build]: https://travis-ci.org/shipitjs/shipit
-[version-badge]: https://img.shields.io/npm/v/shipit-cli.svg?style=flat-square
-[package]: https://www.npmjs.com/package/shipit-cli
-[license-badge]: https://img.shields.io/npm/l/shipit-cli.svg?style=flat-square
+[version-badge]: https://img.shields.io/npm/v/@alicez413/shipit-cli.svg?style=flat-square
+[package]: https://www.npmjs.com/package/@alicez413/shipit-cli
+[license-badge]: https://img.shields.io/npm/l/@alicez413/shipit-cli.svg?style=flat-square
 [license]: https://github.com/shipitjs/shipit/blob/master/LICENSE
 [prs-badge]: https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square
 [prs]: http://makeapullrequest.com

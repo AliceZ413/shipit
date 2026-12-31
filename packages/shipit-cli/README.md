@@ -1,5 +1,7 @@
 # shipit-cli
 
+Part of the unofficial fork of [Shipit](https://github.com/shipitjs/shipit) under `@alicez413`.
+
 [![Build Status][build-badge]][build]
 [![version][version-badge]][package]
 [![MIT License][license-badge]][license]
@@ -7,7 +9,7 @@
 Shipit command line interface.
 
 ```
-npm install --save-dev shipit-cli
+npm install --save-dev @alicez413/shipit-cli
 ```
 
 ## Usage
@@ -31,7 +33,7 @@ Wrap the exported function in `Shipit.defineConfig` to get editor autocompletion
 
 ```js
 // @ts-check
-const Shipit = require('shipit-cli')
+const Shipit = require('@alicez413/shipit-cli')
 
 module.exports = Shipit.defineConfig(shipit => {
   shipit.initConfig({
@@ -46,7 +48,7 @@ module.exports = Shipit.defineConfig(shipit => {
 })
 ```
 
-For ESM, use `import Shipit from 'shipit-cli'` and export `Shipit.defineConfig(...)` as the default.
+For ESM, use `import Shipit from '@alicez413/shipit-cli'` and export `Shipit.defineConfig(...)` as the default.
 
 ## API
 
@@ -165,7 +167,7 @@ MIT
 
 [build-badge]: https://img.shields.io/travis/shipitjs/shipit.svg?style=flat-square
 [build]: https://travis-ci.org/shipitjs/shipit
-[version-badge]: https://img.shields.io/npm/v/shipit-cli.svg?style=flat-square
-[package]: https://www.npmjs.com/package/shipit-cli
-[license-badge]: https://img.shields.io/npm/l/shipit-cli.svg?style=flat-square
+[version-badge]: https://img.shields.io/npm/v/@alicez413/shipit-cli.svg?style=flat-square
+[package]: https://www.npmjs.com/package/@alicez413/shipit-cli
+[license-badge]: https://img.shields.io/npm/l/@alicez413/shipit-cli.svg?style=flat-square
 [license]: https://github.com/shipitjs/shipit/blob/master/LICENSE

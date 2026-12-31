@@ -1,4 +1,4 @@
-import Shipit from 'shipit-cli'
+import Shipit from '@alicez413/shipit-cli'
 import { start } from '../../../tests/util'
 import logTask from './log'
 

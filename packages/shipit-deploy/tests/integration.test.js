@@ -1,6 +1,6 @@
 /* eslint-disable import/no-extraneous-dependencies */
 import path from 'path'
-import { exec } from 'ssh-pool'
+import { exec } from '@alicez413/ssh-pool'
 
 const shipitCli = path.resolve(__dirname, '../../shipit-cli/src/cli.ts')
 const shipitFile = path.resolve(__dirname, './sandbox/shipitfile.babel.js')

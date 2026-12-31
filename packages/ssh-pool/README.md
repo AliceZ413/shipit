@@ -1,5 +1,7 @@
 # ssh-pool
 
+Part of the unofficial fork of [Shipit](https://github.com/shipitjs/shipit) under `@alicez413`.
+
 [![Build Status][build-badge]][build]
 [![version][version-badge]][package]
 [![MIT License][license-badge]][license]
@@ -7,13 +9,13 @@
 Run remote commands over a pool of server using SSH.
 
 ```sh
-npm install ssh-pool
+npm install @alicez413/ssh-pool
 ```
 
 ## Usage
 
 ```js
-import { ConnectionPool } from 'ssh-pool'
+import { ConnectionPool } from '@alicez413/ssh-pool'
 
 const pool = new ConnectionPool(['user@server1', 'user@server2'])
 
@@ -75,7 +77,7 @@ new Connection({
 The log method is used to log output directly:
 
 ```js
-import { Connection } from 'ssh-pool'
+import { Connection } from '@alicez413/ssh-pool'
 
 const connection = new Connection({
   remote: 'localhost',
@@ -162,7 +164,7 @@ Create a new pool of connections and custom options for all connections.
 You can use either short syntax or connections to create a pool.
 
 ```js
-import { Connection, ConnectionPool } from 'ssh-pool'
+import { Connection, ConnectionPool } from '@alicez413/ssh-pool'
 
 // Use shorthand.
 const pool = new ConnectionPool(['server1', 'server2'])
@@ -180,7 +182,7 @@ Connection Pool accepts exactly the same methods as Connection. It runs commands
 Test if rsync is supported on the local machine.
 
 ```js
-import { isRsyncSupported } from 'ssh-pool'
+import { isRsyncSupported } from '@alicez413/ssh-pool'
 
 isRsyncSupported().then(supported => {
   if (supported) {
@@ -196,7 +198,7 @@ isRsyncSupported().then(supported => {
 Execute a command and return an object containing `{ child, stdout, stderr }`.
 
 ```js
-import { exec } from 'ssh-pool'
+import { exec } from '@alicez413/ssh-pool'
 
 exec('echo "hello"')
   .then(({ stdout }) => console.log(stdout))
@@ -209,7 +211,7 @@ MIT
 
 [build-badge]: https://img.shields.io/travis/shipitjs/shipit.svg?style=flat-square
 [build]: https://travis-ci.org/shipitjs/shipit
-[version-badge]: https://img.shields.io/npm/v/ssh-pool.svg?style=flat-square
-[package]: https://www.npmjs.com/package/ssh-pool
-[license-badge]: https://img.shields.io/npm/l/ssh-pool.svg?style=flat-square
+[version-badge]: https://img.shields.io/npm/v/@alicez413/ssh-pool.svg?style=flat-square
+[package]: https://www.npmjs.com/package/@alicez413/ssh-pool
+[license-badge]: https://img.shields.io/npm/l/@alicez413/ssh-pool.svg?style=flat-square
 [license]: https://github.com/shipitjs/shipit/blob/master/LICENSE

@@ -1,13 +1,23 @@
 {
-  "name": "shipit-cli",
+  "name": "@alicez413/shipit-cli",
   "version": "5.3.0",
   "description": "Universal automation and deployment tool written in JavaScript.",
   "engines": {
-    "node": ">=6"
+    "node": ">=24.11.0"
   },
   "author": "Greg Bergé <berge.greg@gmail.com>",
   "license": "MIT",
-  "repository": "https://github.com/shipitjs/shipit/tree/master/packages/shipit-deploy",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AliceZ413/shipit.git",
+    "directory": "packages/shipit-cli"
+  },
+  "homepage": "https://github.com/AliceZ413/shipit/tree/master/packages/shipit-cli#readme",
+  "bugs": "https://github.com/AliceZ413/shipit/issues",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": ["lib", "bin"],
   "main": "./lib/index.cjs",
   "module": "./lib/index.mjs",
   "types": "./lib/index.d.cts",
@@ -45,7 +55,7 @@
     "liftoff": "^3.1.0",
     "orchestrator": "^0.3.7",
     "pretty-hrtime": "^1.0.0",
-    "ssh-pool": "workspace:*",
+    "@alicez413/ssh-pool": "workspace:*",
     "stream-line-wrapper": "^0.1.1",
     "v8flags": "^3.1.0"
   }

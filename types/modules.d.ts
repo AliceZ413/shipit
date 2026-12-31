@@ -27,7 +27,7 @@ declare module 'shipit-utils' {
   export = utils
 }
 
-declare module 'path2/posix' {
+declare module 'path2/posix/index.js' {
   interface Path2 {
     (...paths: string[]): string
     join(...paths: string[]): string

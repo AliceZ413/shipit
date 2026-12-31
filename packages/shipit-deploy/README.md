@@ -1,5 +1,7 @@
 # shipit-deploy
 
+Part of the unofficial fork of [Shipit](https://github.com/shipitjs/shipit) under `@alicez413`.
+
 [![Build Status][build-badge]][build]
 [![version][version-badge]][package]
 [![MIT License][license-badge]][license]
@@ -16,7 +18,7 @@ Set of deployment tasks for [Shipit](https://github.com/shipitjs/shipit).
 ## Install
 
 ```
-npm install shipit-deploy
+npm install @alicez413/shipit-deploy
 ```
 
 If you are deploying from Windows, you may want to have a look at the [wiki page about usage in Windows](https://github.com/shipitjs/shipit/blob/master/packages/shipit-deploy/docs/Windows.md).
@@ -27,7 +29,7 @@ If you are deploying from Windows, you may want to have a look at the [wiki page
 
 ```js
 module.exports = shipit => {
-  require('shipit-deploy')(shipit)
+  require('@alicez413/shipit-deploy')(shipit)
 
   shipit.initConfig({
     default: {
@@ -272,7 +274,7 @@ MIT
 
 [build-badge]: https://img.shields.io/travis/shipitjs/shipit.svg?style=flat-square
 [build]: https://travis-ci.org/shipitjs/shipit
-[version-badge]: https://img.shields.io/npm/v/shipit-deploy.svg?style=flat-square
-[package]: https://www.npmjs.com/package/shipit-deploy
-[license-badge]: https://img.shields.io/npm/l/shipit-deploy.svg?style=flat-square
+[version-badge]: https://img.shields.io/npm/v/@alicez413/shipit-deploy.svg?style=flat-square
+[package]: https://www.npmjs.com/package/@alicez413/shipit-deploy
+[license-badge]: https://img.shields.io/npm/l/@alicez413/shipit-deploy.svg?style=flat-square
 [license]: https://github.com/shipitjs/shipit/blob/master/LICENSE
