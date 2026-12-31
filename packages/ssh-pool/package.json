@@ -1,6 +1,6 @@
 {
   "name": "@alicez0413/ssh-pool",
-  "version": "5.4.0",
+  "version": "5.4.1",
   "description": "Run remote commands over a pool of server using SSH.",
   "engines": {
     "node": ">=24.11.0"
@@ -17,7 +17,9 @@
   "publishConfig": {
     "access": "public"
   },
-  "files": ["lib"],
+  "files": [
+    "lib"
+  ],
   "main": "./lib/index.cjs",
   "module": "./lib/index.mjs",
   "types": "./lib/index.d.cts",

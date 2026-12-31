@@ -1,6 +1,6 @@
 {
   "name": "@alicez0413/shipit-deploy",
-  "version": "5.4.0",
+  "version": "5.4.1",
   "description": "Deployment tasks for Shipit.",
   "engines": {
     "node": ">=24.11.0"
@@ -17,7 +17,9 @@
   "publishConfig": {
     "access": "public"
   },
-  "files": ["lib"],
+  "files": [
+    "lib"
+  ],
   "main": "./lib/index.cjs",
   "module": "./lib/index.mjs",
   "types": "./lib/index.d.cts",
