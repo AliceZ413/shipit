@@ -1,5 +1,5 @@
 {
-  "name": "@alicez413/ssh-pool",
+  "name": "@alicez0413/ssh-pool",
   "version": "5.4.0",
   "description": "Run remote commands over a pool of server using SSH.",
   "engines": {
