@@ -1,6 +1,6 @@
 {
   "name": "@alicez413/ssh-pool",
-  "version": "5.3.0",
+  "version": "5.4.0",
   "description": "Run remote commands over a pool of server using SSH.",
   "engines": {
     "node": ">=24.11.0"
